@@ -5,66 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Persianas y mamparas Paco</title>
 <meta name="description" content="Instalación y reparación de persianas y mamparas a medida.">
-<style>
-  :root{
-    --tinta:#14323f; --fondo:#f6f2ea; --toldo:#e8702a;
-    --agua:#bfe3e6; --blanco:#fff;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.6}
-  .caja{width:min(1080px,92%);margin:auto}
-
-  header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;flex-wrap:wrap}
-  .logo{font-weight:900;font-size:1.3rem}
-  .logo span{color:var(--toldo)}
-  nav a{color:inherit;text-decoration:none;margin-left:1.2rem;font-weight:600}
-  nav a:hover{color:var(--toldo)}
-
-  .portada{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center;padding:3rem 0 5rem}
-  h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.05;letter-spacing:-.03em}
-  h1 em{font-style:normal;color:var(--toldo)}
-  .portada p{margin:1.5rem 0 2rem;font-size:1.15rem;max-width:32ch}
-  .boton{display:inline-block;background:var(--toldo);color:var(--tinta);padding:.9rem 1.6rem;border:0;border-radius:50px;font:700 1rem inherit;text-decoration:none;cursor:pointer;transition:transform .2s}
-  .boton:hover{transform:translateY(-3px)}
-
-  .ventana{position:relative;aspect-ratio:4/5;max-width:380px;width:100%;margin:auto;border:14px solid var(--blanco);border-radius:8px;overflow:hidden;box-shadow:0 25px 50px #14323f33;background:linear-gradient(#8fd0f0,#fde9c4)}
-  .sol{position:absolute;width:70px;height:70px;border-radius:50%;background:#ffc93c;top:18%;right:15%;box-shadow:0 0 50px #ffc93c}
-  .colina{position:absolute;width:150%;height:45%;bottom:-12%;left:-25%;border-radius:50%;background:#6a9c6e}
-  .persiana{position:absolute;top:0;left:0;width:100%;height:55%;background:repeating-linear-gradient(#e9e4da 0 18px,#b9b2a5 18px 21px);border-bottom:10px solid var(--tinta)}
-  .control{max-width:380px;margin:1rem auto 0;text-align:center;font-weight:600}
-  .control input{width:100%;accent-color:var(--toldo)}
-
-  section{padding:5rem 0}
-  h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:2rem}
-  .tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
-  .tarjeta{background:var(--blanco);padding:1.8rem;border-radius:18px;border-top:6px solid var(--toldo);transition:transform .25s}
-  .tarjeta:hover{transform:translateY(-6px)}
-  .tarjeta h3{margin-bottom:.5rem}
-
-  .oscuro{background:var(--tinta);color:var(--blanco)}
-  .dos{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-  .ducha{position:relative;height:340px;border:8px solid #cfd8dc;border-radius:8px;overflow:hidden;cursor:pointer;width:100%;background:linear-gradient(90deg,#ffffff22 1px,transparent 1px) 0 0/40px 40px,linear-gradient(#ffffff22 1px,transparent 1px) 0 0/40px 40px,#3b7f8c}
-  .cristal{position:absolute;top:0;bottom:0;width:50%;background:#bfe3e699;border:3px solid #cfd8dc;backdrop-filter:blur(3px)}
-  .fijo{left:0}
-  .movil{left:50%;transition:left .8s ease}
-  .movil::after{content:"";position:absolute;left:14px;top:40%;width:6px;height:70px;border-radius:6px;background:var(--blanco)}
-  .ducha[aria-pressed="true"] .movil{left:4%}
-
-  .pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;list-style:none;counter-reset:paso}
-  .pasos li{counter-increment:paso}
-  .pasos li::before{content:counter(paso);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--agua);font-weight:900;margin-bottom:.8rem}
-
-  form{display:grid;gap:1rem;max-width:520px}
-  input[type=text],select,textarea{width:100%;padding:.9rem;border:2px solid #14323f22;border-radius:10px;font:inherit;background:var(--blanco);color:var(--tinta)}
-  footer{padding:2rem 0;text-align:center;border-top:1px solid #14323f22}
-
-  @media(max-width:760px){
-    .portada,.dos{grid-template-columns:1fr}
-    nav a{margin:0 1rem 0 0}
-  }
-  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
